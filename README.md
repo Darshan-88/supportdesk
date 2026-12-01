@@ -14,4 +14,8 @@ Built a customer support ticket management interface with searchable inbox, prio
 ## Interview topics
 Master-detail state, safe text rendering, form validation, local persistence, accessible controls, and integration with a secured ticket API.
 
-Deployment verification pending; independent browser tests pending.
+## Deployment
+- Production: https://supportdesk-roan.vercel.app/
+- Source: https://github.com/Darshan-88/supportdesk
+
+Vercel confirmed production READY with an assigned production alias. Developer footer links verified in committed source. Independent public HTTP, browser interaction and responsive layout tests remain pending.
